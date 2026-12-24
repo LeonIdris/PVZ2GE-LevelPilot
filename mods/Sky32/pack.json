@@ -1,0 +1,12 @@
+{
+  "name": "云端堡垒 32 自动守舰",
+  "description": "云端堡垒32自动守舰。自动布阵、收集和使用叶绿素。优先应对甲板威胁，僵王可被命中时使用飞天射手大招。手动选卡期间暂缓操作。",
+  "uuid": "local.skypilot.level32",
+  "version": "1.1.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}

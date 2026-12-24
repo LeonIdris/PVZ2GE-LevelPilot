@@ -1,0 +1,7 @@
+{
+ "name":"巨浪沙滩 36 自动守花",
+ "description":"仅接管巨浪沙滩36。参考 TS_Inoob 的 A 难禁叶不丢车打法，自动布阵、香蕉瞄准及鳄梨截击，危急时会用叶绿素。手动选卡时暂停接管。",
+ "uuid":"local.beachpilot.level36","version":"1.0.1","apiVersion":2,"packFormatVersion":1,
+ "js":{"entry":"scripts/main.js","requiresTrustedExecution":true}
+}
+

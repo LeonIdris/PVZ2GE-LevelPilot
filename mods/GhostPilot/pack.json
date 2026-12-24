@@ -1,0 +1,12 @@
+{
+  "name": "幽灵辣椒任务 2 自动布阵",
+  "description": "仅在幽灵辣椒任务 2 中自动选择传送带植物、种植和调度矿车。退出该关停止。",
+  "uuid": "local.ghostpilot.level2",
+  "version": "1.2.9",
+  "packFormatVersion": 1,
+  "apiVersion": 2,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}

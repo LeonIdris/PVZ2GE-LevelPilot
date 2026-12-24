@@ -1,0 +1,1 @@
+{"name":"古埃及 34 自动布阵","description":"埃及34 前两波合炸，前七波四颗樱桃，末波搜索。当前试验会话失败自动重试，通关停止。","uuid":"local.egyptpilot.level34","version":"2.0.1","apiVersion":2,"packFormatVersion":1,"js":{"entry":"scripts/main.js","requiresTrustedExecution":true}}

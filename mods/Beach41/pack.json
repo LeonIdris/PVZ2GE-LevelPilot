@@ -1,0 +1,12 @@
+{
+  "name": "巨浪沙滩 41 自动守花",
+  "description": "沙滩41禁叶控波。仅用棱镜草普通射击守花，自动布阵、清板和收集阳光。叶绿素只收集，不自动使用。",
+  "uuid": "local.beachpilot.level41",
+  "version": "1.3.1",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
