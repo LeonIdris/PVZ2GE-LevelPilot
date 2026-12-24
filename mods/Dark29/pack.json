@@ -1,0 +1,1 @@
+{"name":"黑暗时代 29 自动操作","description":"识别出怪墓碑，使用传送带噬碑藤。仅黑暗 29 生效。","uuid":"local.darkpilot.level29","version":"1.0.0","apiVersion":2,"packFormatVersion":1,"js":{"entry":"scripts/main.js","requiresTrustedExecution":true}}
