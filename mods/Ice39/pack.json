@@ -1,0 +1,3 @@
+{"name":"冰河世界 39 自动通关","description":"锁A零叶绿素策略，自动种植、铲花、解冻与眩晕，记录产阳光挑战进度。","uuid":"local.icepilot.level39","version":"2.0.1","apiVersion":2,"packFormatVersion":1,"js":{"entry":"scripts/main.js","requiresTrustedExecution":true}}
+
+
