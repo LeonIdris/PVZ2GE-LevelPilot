@@ -1,0 +1,1 @@
+{"name":"巨浪沙滩 42 自动操作","description":"沙滩 42 锁 A。陆地架设椰子炮，水上部署海豌豆和冰龙草。用缠绕水草和炮击打断机甲僵王吸取，避开鲨鱼落点并自动补阵。","uuid":"local.beachpilot.level42","version":"1.0.0","apiVersion":2,"packFormatVersion":1,"js":{"entry":"scripts/main.js","requiresTrustedExecution":true}}
