@@ -1,0 +1,12 @@
+{
+  "name": "流星花 1 自动通关",
+  "description": "锁 A，保护三株流星花，甜菜护卫补防，眩晕洋葱拦火把。",
+  "uuid": "local.meteorpilot.level1",
+  "version": "1.0.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
