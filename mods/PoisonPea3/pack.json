@@ -1,0 +1,12 @@
+{
+  "name": "毒液豌豆 3 自动通关（禁叶）",
+  "description": "锁 A 禁叶版。先铺九葵和第三列毒液豌豆，再换后两列和第四列。全程不使用植物大招。",
+  "uuid": "local.poisonpeapilot.level3",
+  "version": "1.7.1",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
