@@ -8,25 +8,26 @@
 
 | 关卡 | 版本 | 下载 |
 |---|---|---|
-| 幽灵辣椒任务 2 | 1.2.9 | [GhostPilot](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/GhostPilot-1.2.9.zip) |
-| 流星花任务 1 | 1.0.0 | [MeteorFlower1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/MeteorFlower1-1.0.0.zip) |
-| 毒液豌豆任务 2 | 1.2.0 | [PoisonPea2](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/PoisonPea2-1.2.0.zip) |
-| 毒液豌豆任务 3（禁叶） | 1.7.1 | [PoisonPea3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/PoisonPea3-1.7.1.zip) |
-| 毒液豌豆任务 4 | 1.3.0 | [PoisonPea4](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/PoisonPea4-1.3.0.zip) |
-| 寒冰菇任务 3 | 1.0.0 | [IceShroom3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/IceShroom3-1.0.0.zip) |
-| 巨浪沙滩 36 | 1.0.1 | [Beach36](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Beach36-1.0.1.zip) |
-| 巨浪沙滩 41 | 1.3.1 | [Beach41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Beach41-1.3.1.zip) |
-| 巨浪沙滩 42 | 1.0.0 | [Beach42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Beach42-1.0.0.zip) |
-| 云端堡垒 32 | 1.1.0 | [Sky32](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Sky32-1.1.0.zip) |
-| 古埃及 34 | 2.0.1 | [Egypt34](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Egypt34-2.0.1.zip) |
-| 古埃及 35 | 2.0.0 | [Egypt35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Egypt35-2.0.0.zip) |
-| 狂野西部 35 | 3.0.0 | [West35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/West35-3.0.0.zip) |
-| 冰河世界 39 | 2.0.1 | [Ice39](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Ice39-2.0.1.zip) |
-| 黑暗时代 29 | 1.0.0 | [Dark29](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Dark29-1.0.0.zip) |
-| 黑暗时代 30 | 1.2.0 | [Dark30](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Dark30-1.2.0.zip) |
-| 遥远未来 35 | 1.0.0 | [Future35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Future35-1.0.0.zip) |
-| 摇滚年代 41 | 3.7.0 | [Rock41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Rock41-3.7.0.zip) |
-| 摇滚年代 42 | 1.3.0 | [Rock42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.13.0/Rock42-1.3.0.zip) |
+| 幽灵辣椒任务 2 | 1.2.9 | [GhostPilot](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/GhostPilot-1.2.9.zip) |
+| 流星花任务 1 | 1.0.0 | [MeteorFlower1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/MeteorFlower1-1.0.0.zip) |
+| 毒液豌豆任务 2 | 1.2.0 | [PoisonPea2](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/PoisonPea2-1.2.0.zip) |
+| 毒液豌豆任务 3（禁叶） | 1.7.1 | [PoisonPea3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/PoisonPea3-1.7.1.zip) |
+| 毒液豌豆任务 4 | 1.3.0 | [PoisonPea4](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/PoisonPea4-1.3.0.zip) |
+| 寒冰菇任务 3 | 1.0.0 | [IceShroom3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/IceShroom3-1.0.0.zip) |
+| 寒冰菇任务 4 | 1.5.0 | [IceShroom4](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/IceShroom4-1.5.0.zip) |
+| 巨浪沙滩 36 | 1.0.1 | [Beach36](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Beach36-1.0.1.zip) |
+| 巨浪沙滩 41 | 1.3.1 | [Beach41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Beach41-1.3.1.zip) |
+| 巨浪沙滩 42 | 1.0.0 | [Beach42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Beach42-1.0.0.zip) |
+| 云端堡垒 32 | 1.1.0 | [Sky32](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Sky32-1.1.0.zip) |
+| 古埃及 34 | 2.0.1 | [Egypt34](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Egypt34-2.0.1.zip) |
+| 古埃及 35 | 2.0.0 | [Egypt35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Egypt35-2.0.0.zip) |
+| 狂野西部 35 | 3.0.0 | [West35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/West35-3.0.0.zip) |
+| 冰河世界 39 | 2.0.1 | [Ice39](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Ice39-2.0.1.zip) |
+| 黑暗时代 29 | 1.0.0 | [Dark29](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Dark29-1.0.0.zip) |
+| 黑暗时代 30 | 1.2.0 | [Dark30](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Dark30-1.2.0.zip) |
+| 遥远未来 35 | 1.0.0 | [Future35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Future35-1.0.0.zip) |
+| 摇滚年代 41 | 3.7.0 | [Rock41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Rock41-3.7.0.zip) |
+| 摇滚年代 42 | 1.3.0 | [Rock42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.14.0/Rock42-1.3.0.zip) |
 
 ## 安装与使用
 
@@ -70,6 +71,12 @@
 锁 A 难度，共 12 波。寒冰菇轮流冻结全场，香蕉发射器优先瞄准逼近的巨人和成群的僵尸。选定下一个目标时，会把已经发射、尚未落地的香蕉算进去。
 
 本版有一局锁 A 实测保住了全部 5 辆小推车。实战中仍有不少操作问题，不能保证每次都能通关或保住全部小推车。
+
+### 寒冰菇任务 4
+
+锁 A 难度，共 18 波。树脂投手沿第 1 列移动减速，潜伏芹菜在第 6 列矿车上跨路背击，也会在其他列铲掉重种。寒冰菇紧邻种在第 2 列，模组根据放鸡剩余时间提前触发冻结，让伤害尽量落在最后一只鸡出现之后。叶绿素优先留给鸡群，每株寒冰菇最多强化一次。
+
+本版已在锁 A 难度下实战通关。芹菜换路和寒冰菇释放时机仍较固定，遇到不同的出怪组合可能需要重试。
 
 ### 巨浪沙滩 36
 

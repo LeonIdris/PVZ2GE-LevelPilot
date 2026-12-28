@@ -1,0 +1,12 @@
+{
+  "name": "寒冰菇 4 自动通关",
+  "description": "锁 A。按放鸡倒计时和寒冰菇前摇提前清鸡。保留叶绿素应对鸡群，每株只强化一次。",
+  "uuid": "local.iceshroompilot.level4",
+  "version": "1.5.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
