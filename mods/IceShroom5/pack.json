@@ -1,0 +1,12 @@
+{
+  "name": "寒冰菇 5 沙尘暴冻结",
+  "description": "寒冰菇任务 5。禁叶自动轮冻，预判沙尘暴优先。选卡、种植及其他操作由玩家完成。",
+  "uuid": "local.iceshroompilot.level5",
+  "version": "1.1.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
