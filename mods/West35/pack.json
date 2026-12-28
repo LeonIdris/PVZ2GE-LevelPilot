@@ -1,0 +1,1 @@
+{"name":"狂野西部 35 自动操作","description":"狂野西部 35 锁 A。矿车引诱巨人挥锤后换行，避开导弹。僵王冲锋时让出两路清场，冲锋后补阵。","uuid":"local.westpilot.level35","version":"3.0.0","apiVersion":2,"packFormatVersion":1,"js":{"entry":"scripts/main.js","requiresTrustedExecution":true}}
