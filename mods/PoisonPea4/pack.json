@@ -1,0 +1,12 @@
+{
+  "name": "毒液豌豆 4 自动通关",
+  "description": "锁 A。第 3、4 列种原始向日葵，第 1、2 列铺满毒液豌豆后逐株替换第 3 列。保留第 4 列产阳光。",
+  "uuid": "local.poisonpeapilot.level4",
+  "version": "1.3.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
