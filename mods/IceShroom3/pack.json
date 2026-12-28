@@ -1,0 +1,12 @@
+{
+  "name": "寒冰菇 3 自动通关",
+  "description": "锁 A。轮流触发寒冰菇，香蕉发射器瞄准成群僵尸和巨人。",
+  "uuid": "local.iceshroompilot.level3",
+  "version": "1.0.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
