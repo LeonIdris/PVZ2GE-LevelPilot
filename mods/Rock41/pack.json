@@ -1,0 +1,1 @@
+{"name":"摇滚年代 41 自动操作","description":"锁 A，第 5 波第一路丢炮时补防，末波按剩余复活卡补第四路芹菜或第五路炮。自动选卡开炮，记录本地对局。","uuid":"local.rockpilot.level41","version":"3.7.0","apiVersion":2,"packFormatVersion":1,"js":{"entry":"scripts/main.js","requiresTrustedExecution":true}}
