@@ -1,0 +1,1 @@
+{"name":"黑暗时代 30 自动操作","description":"黑暗 30 锁 A。用自带强化的磁力菇打断喷火、火球连射和召唤，关内叶绿素只给杰克南瓜。","uuid":"local.darkpilot.level30","version":"1.2.0","apiVersion":2,"packFormatVersion":1,"js":{"entry":"scripts/main.js","requiresTrustedExecution":true}}
