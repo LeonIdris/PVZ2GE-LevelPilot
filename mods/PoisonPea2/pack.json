@@ -1,0 +1,12 @@
+{
+  "name": "毒液豌豆 2 自动通关",
+  "description": "锁 A。后排双车分路叠毒，留空矿车接孢子菇，拦停冲锋后撤车。",
+  "uuid": "local.poisonpeapilot.level2",
+  "version": "1.2.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
