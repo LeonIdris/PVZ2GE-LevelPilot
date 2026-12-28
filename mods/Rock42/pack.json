@@ -1,0 +1,1 @@
+{"name":"摇滚年代 42 自动操作","description":"锁 A 僵王战。叶绿素只给爆浆草莓，无可用草莓时保留。自动种植与发射，仅摇滚年代 42 生效。","uuid":"local.rockpilot.level42","version":"1.3.0","apiVersion":2,"packFormatVersion":1,"js":{"entry":"scripts/main.js","requiresTrustedExecution":true}}

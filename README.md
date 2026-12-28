@@ -8,15 +8,16 @@
 
 | 关卡 | 版本 | 下载 |
 |---|---|---|
-| 幽灵辣椒任务 2 | 1.2.9 | [GhostPilot](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/GhostPilot-1.2.9.zip) |
-| 巨浪沙滩 36 | 1.0.1 | [Beach36](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/Beach36-1.0.1.zip) |
-| 巨浪沙滩 41 | 1.3.1 | [Beach41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/Beach41-1.3.1.zip) |
-| 云端堡垒 32 | 1.1.0 | [Sky32](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/Sky32-1.1.0.zip) |
-| 古埃及 34 | 2.0.1 | [Egypt34](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/Egypt34-2.0.1.zip) |
-| 古埃及 35 | 2.0.0 | [Egypt35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/Egypt35-2.0.0.zip) |
-| 冰河世界 39 | 2.0.1 | [Ice39](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/Ice39-2.0.1.zip) |
-| 黑暗时代 29 | 1.0.0 | [Dark29](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/Dark29-1.0.0.zip) |
-| 摇滚年代 41 | 3.7.0 | [Rock41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.3.0/Rock41-3.7.0.zip) |
+| 幽灵辣椒任务 2 | 1.2.9 | [GhostPilot](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/GhostPilot-1.2.9.zip) |
+| 巨浪沙滩 36 | 1.0.1 | [Beach36](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Beach36-1.0.1.zip) |
+| 巨浪沙滩 41 | 1.3.1 | [Beach41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Beach41-1.3.1.zip) |
+| 云端堡垒 32 | 1.1.0 | [Sky32](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Sky32-1.1.0.zip) |
+| 古埃及 34 | 2.0.1 | [Egypt34](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Egypt34-2.0.1.zip) |
+| 古埃及 35 | 2.0.0 | [Egypt35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Egypt35-2.0.0.zip) |
+| 冰河世界 39 | 2.0.1 | [Ice39](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Ice39-2.0.1.zip) |
+| 黑暗时代 29 | 1.0.0 | [Dark29](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Dark29-1.0.0.zip) |
+| 摇滚年代 41 | 3.7.0 | [Rock41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Rock41-3.7.0.zip) |
+| 摇滚年代 42 | 1.3.0 | [Rock42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.4.0/Rock42-1.3.0.zip) |
 
 ## 安装与使用
 
@@ -69,6 +70,12 @@
 
 利用黏液桉果配合潜伏芹菜拦截巨人，并根据剩余卡片补充防线。
 
+### 摇滚年代 42
+
+自动使用传送带卡片布阵，根据僵王阶段和各路僵尸的位置发射爆浆草莓、投掷冬青叶。叶绿素只给爆浆草莓，没有合适的草莓时会保留。
+
+已在锁 A 难度下实战通关。牌序和出怪位置会影响结果，可能需要重试。
+
 ## 其他说明
 
-冰河世界 39、古埃及 34、古埃及 35、黑暗时代 29 和摇滚年代 41 会在游戏本地记录对局数据。
+冰河世界 39、古埃及 34、古埃及 35、黑暗时代 29、摇滚年代 41 和摇滚年代 42 会在游戏本地记录对局数据。
