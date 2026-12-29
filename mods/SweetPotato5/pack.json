@@ -1,0 +1,12 @@
+{
+  "name": "甜薯 5 自动通关",
+  "description": "阳光豆只在第 2、4 路使用，优先剩余总血量高的目标。甘蓝只用于炸膛、海鸥或把第 3 路地面僵尸推下水。",
+  "uuid": "local.sweetpotatopilot.level5",
+  "version": "1.6.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
