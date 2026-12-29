@@ -1,0 +1,12 @@
+{
+  "name": "吸血牛肝菌 3 自动通关",
+  "description": "锁 A。首波冻住落单小鬼，双牛肝菌分路吸血，按本体血量和模仿者变身时间预判补防。",
+  "uuid": "local.vamporcinipilot.level3",
+  "version": "1.2.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
