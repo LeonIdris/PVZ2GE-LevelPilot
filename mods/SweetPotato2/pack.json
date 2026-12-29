@@ -1,8 +1,8 @@
 {
   "name": "甜薯 2 自动通关",
-  "description": "锁 A。开局优先黄金叶，双路集中防守。高坚果仅在第 2、4 路第 6 列按需种植，受损时使用坚果包扎术。末波高坚果前积怪时，优先给同路大喷菇使用叶绿素。",
+  "description": "锁 A。仅在第 12 波高坚果前同路僵尸剩余总血量（含护甲）达到 2400 时给大喷菇开大。",
   "uuid": "local.sweetpotatopilot.level2",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "apiVersion": 2,
   "packFormatVersion": 1,
   "js": {

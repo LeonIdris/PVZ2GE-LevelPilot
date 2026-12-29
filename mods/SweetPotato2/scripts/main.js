@@ -204,7 +204,6 @@ function play({s,cell,plants,zombies,use,feed,sun,pf,ready,wave}){
  const carried=zombies.filter(t=>farmer(t)&&t.x>=5&&t.x<=10.3)
  const surfers=zombies.filter(t=>board(t)&&t.x>=5.7&&t.x<=11)
  const enemies=zombies.filter(t=>t.x>=4.7&&t.x<=10.2)
- const many=enemies.filter(t=>t.x<8.7)
  const incoming=r=>enemies.filter(t=>t.r===r||Math.abs(t.r-r)===1)
  const corn=plants.find(v=>v.c<=4&&v.k==='kernelpult'&&v.q.foodable&&!v.q.fooding)
  const pressure=r=>incoming(r).reduce((v,t)=>v+(t.r===r?1:.6)*(bird(t)?7:farmer(t)?4:1+Math.min(t.hp/600,3))*(t.x<6.5?3:1),0)
@@ -216,24 +215,19 @@ function play({s,cell,plants,zombies,use,feed,sun,pf,ready,wave}){
    cell(v.p).replantable?.(ready.tallnut?.cf?.ID??v.q.ID)===v.q)
    .sort((a,b)=>a.q.health-b.q.health)
  if(ready.tallnut&&repair.length&&use('tallnut',repair.map(v=>v.p)))return
- // Hold one charge per defended lane in the closing waves.
- const fronts=lanes.filter(r=>spot(r*10+6)?.k==='tallnut'&&armed(r).length)
- const piles=fronts.map(r=>{
-  const group=enemies.filter(t=>t.r===r&&t.x>=5.75&&t.x<=7.45&&!bird(t))
-  return {r,count:group.length,hp:group.reduce((h,t)=>h+t.hp,0)}
- }).sort((a,b)=>b.count-a.count||b.hp-a.hp)
- if(pf&&wave>=12){
-  for(const {r,count} of piles){
-   if(count<3||s.until['f'+r]>time)continue
+ // Only the last wave may consume plant food. Count remaining body and armor HP.
+ if(pf&&wave===12){
+  const loads=lanes.filter(r=>spot(r*10+6)?.k==='tallnut'&&!(s.until['f'+r]>time))
+   .map(r=>({r,hp:enemies.filter(t=>t.r===r&&t.x>=6&&t.x<=7.45&&!bird(t))
+    .reduce((sum,t)=>sum+Math.max(0,t.hp),0)}))
+   .sort((a,b)=>b.hp-a.hp)
+  for(const {r,hp} of loads){
+   if(hp<2400)break
    for(const gun of armed(r).sort((a,b)=>b.c-a.c)){
     if(feed(gun)){s.until['f'+r]=time+3.1;return}
    }
   }
  }
- const protectedRows=fronts.filter(r=>!(s.until['f'+r]>time))
- const stock=wave>=12?protectedRows.length:wave>=10?Math.min(1,fronts.length):0
- const emergency=enemies.some(t=>t.x<5.9||bird(t)&&t.x<7)
- const spare=pf>stock||emergency
  // Spend a separate front plant while the board is intact. Do not count the core wall.
  const padRows=new Set()
  for(const t of surfers){
@@ -250,42 +244,10 @@ function play({s,cell,plants,zombies,use,feed,sun,pf,ready,wave}){
   const guns=plants.filter(v=>v.r===t.r&&v.k==='fumeshroom'&&v.c<t.x&&v.c+4.35>=t.x)
   if(guns.length)continue
   const front=t.r*10
-  if(corn&&pf&&spare&&t.x<=9.65&&time>=(s.cornUntil??0))continue
-  if(time<(s.cornUntil??0)||s.until['f'+t.r]>time)continue
+  if(s.until['f'+t.r]>time)continue
   const positions=([2,3,4].includes(t.r)?[7]:[6,7]).filter(c=>c<t.x-.6).map(c=>front+c)
   if(use('fumeshroom',positions))return
  }
- if(pf&&spare){
-  if(corn&&carried.some(t=>t.x<=9.65)&&time>=(s.cornUntil??0)&&feed(corn)){
-   s.cornUntil=time+4
-   return
-  }
-  for(const t of carried){
-   if(time<(s.cornUntil??0)||t.x>9.65||s.until['f'+t.r]>time)continue
-   const gun=plants.find(v=>v.r===t.r&&v.k==='fumeshroom'&&v.c<t.x)
-   if(gun&&feed(gun)){s.until['f'+t.r]=time+3.1;return}
-  }
-  for(const r of rank){
-   const f=armed(r).filter(v=>v.q.foodable&&!v.q.fooding).sort((a,b)=>b.c-a.c)[0]
-   if(wave>=12&&fronts.includes(r)&&!emergency)continue
-   if(!f||s.until['f'+r]>time)continue
-   const line=many.filter(t=>t.r===r)
-   if(time<(s.cornUntil??0)&&!line.some(bird))continue
-   const burst=line.some(t=>bird(t)&&t.x<7.8||farmer(t)&&t.x<8.2||
-    t.x<6.5&&(t.k.includes('surfer')||t.hp>900||!spot(r*10+5)))
-   if((burst||line.length>=4||pf>=4&&line.length>=2)&&feed(f)){
-    s.until['f'+r]=time+3.1
-    return
-   }
-  }
-  const off=many.filter(t=>t.r%2&&t.x<7.8&&(farmer(t)||bird(t)))
-  if(corn&&time>=(s.cornUntil??0)&&(off.length||many.length>=7||pf>=4&&many.length>=3)&&feed(corn)){s.cornUntil=time+3;return}
-  for(const r of rank){
-   const lure=spot(r*10+5)
-   if(time>=(s.cornUntil??0)&&lure?.k===potato&&incoming(r).some(t=>t.r!==r&&t.x<7.2&&(farmer(t)||bird(t)))&&feed(lure))return
-  }
- }
-
  const gold=[25,45,24,44,21,41].filter(p=>spot(p))
  const tiles=gold.filter(p=>cell(p).tilesInSquare?.length).length
  const missing=rank.filter(r=>!armed(r).length)
