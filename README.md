@@ -19,7 +19,7 @@
 | 吸血牛肝菌任务 1 | 1.1.0 | [Vamporcini1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Vamporcini1-1.1.0.zip) |
 | 吸血牛肝菌任务 3 | 1.2.0 | [Vamporcini3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Vamporcini3-1.2.0.zip) |
 | 甜薯任务 1 | 1.0.0 | [SweetPotato1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/SweetPotato1-1.0.0.zip) |
-| 甜薯任务 2 | 1.4.1 | [SweetPotato2](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/SweetPotato2-1.4.1.zip) |
+| 甜薯任务 2 | 1.4.2 | [SweetPotato2](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/SweetPotato2-1.4.2.zip) |
 | 巨浪沙滩 36 | 1.0.1 | [Beach36](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Beach36-1.0.1.zip) |
 | 巨浪沙滩 41 | 1.3.1 | [Beach41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Beach41-1.3.1.zip) |
 | 巨浪沙滩 42 | 1.0.0 | [Beach42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Beach42-1.0.0.zip) |
@@ -127,7 +127,7 @@
 
 锁 A 难度。黄金叶优先铺在预置甜薯和大喷菇脚下。第 2、4 路用高坚果守住花坛，受损后用坚果包扎术修复。提前打出僵尸鸡，给持板冲浪僵尸放垫材。
 
-仅第 12 波使用叶绿素。高坚果前同路僵尸剩余总血量（含护甲，不计僵尸鸡）达到 2400 时，给同路大喷菇开大。两路都达标时优先处理剩余总血量较高的一路。
+仅第 12 波使用叶绿素。高坚果前同路僵尸剩余总血量（含护甲，不计僵尸鸡）达到 2400 时，给同路大喷菇开大。高坚果被吃掉或缺位且有敌人逼近防线时，立即给同路大喷菇开大，不受血量限制。缺墙的路优先，同等条件下优先处理剩余总血量较高的一路。
 
 ### 巨浪沙滩 36
 

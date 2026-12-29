@@ -210,24 +210,29 @@ function play({s,cell,plants,zombies,use,feed,sun,pf,ready,wave}){
  const rank=lanes.slice().sort((a,b)=>pressure(b)-pressure(a))
  const urgent=enemies.some(t=>t.x<6.8)
  const time=s.a.gamedTime??Date.now()/1000
- const repair=plants.filter(v=>v.k==='tallnut'&&(v.p===26||v.p===46)&&
-   !surfers.some(t=>t.r===v.r&&t.x<7.6)&&
-   cell(v.p).replantable?.(ready.tallnut?.cf?.ID??v.q.ID)===v.q)
-   .sort((a,b)=>a.q.health-b.q.health)
- if(ready.tallnut&&repair.length&&use('tallnut',repair.map(v=>v.p)))return
- // Only the last wave may consume plant food. Count remaining body and armor HP.
+ // A breached lane in the final wave takes priority over an intact wall.
  if(pf&&wave===12){
-  const loads=lanes.filter(r=>spot(r*10+6)?.k==='tallnut'&&!(s.until['f'+r]>time))
-   .map(r=>({r,hp:enemies.filter(t=>t.r===r&&t.x>=6&&t.x<=7.45&&!bird(t))
-    .reduce((sum,t)=>sum+Math.max(0,t.hp),0)}))
-   .sort((a,b)=>b.hp-a.hp)
-  for(const {r,hp} of loads){
-   if(hp<2400)break
+  const loads=[]
+  for(const r of lanes){
+   if(s.until['f'+r]>time)continue
+   const wall=spot(r*10+6)
+   const breach=wall?.k!=='tallnut'||wall.q.dead||wall.q.health<=0
+   const group=enemies.filter(t=>t.r===r&&t.x<=7.45&&(breach||t.x>=6&&!bird(t)))
+   const hp=group.reduce((sum,t)=>sum+Math.max(0,t.hp),0)
+   if(group.length&&(breach||hp>=2400))loads.push({r,breach,hp})
+  }
+  loads.sort((a,b)=>Number(b.breach)-Number(a.breach)||b.hp-a.hp)
+  for(const {r} of loads){
    for(const gun of armed(r).sort((a,b)=>b.c-a.c)){
     if(feed(gun)){s.until['f'+r]=time+3.1;return}
    }
   }
  }
+ const repair=plants.filter(v=>v.k==='tallnut'&&(v.p===26||v.p===46)&&
+   !surfers.some(t=>t.r===v.r&&t.x<7.6)&&
+   cell(v.p).replantable?.(ready.tallnut?.cf?.ID??v.q.ID)===v.q)
+   .sort((a,b)=>a.q.health-b.q.health)
+ if(ready.tallnut&&repair.length&&use('tallnut',repair.map(v=>v.p)))return
  // Spend a separate front plant while the board is intact. Do not count the core wall.
  const padRows=new Set()
  for(const t of surfers){

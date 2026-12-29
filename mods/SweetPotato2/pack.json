@@ -1,8 +1,8 @@
 {
   "name": "甜薯 2 自动通关",
-  "description": "锁 A。仅在第 12 波高坚果前同路僵尸剩余总血量（含护甲）达到 2400 时给大喷菇开大。",
+  "description": "只在末波给同路大喷菇开大。高坚果前总血量达到 2400 时使用，缺墙且有敌人逼近时立即使用。",
   "uuid": "local.sweetpotatopilot.level2",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "apiVersion": 2,
   "packFormatVersion": 1,
   "js": {
