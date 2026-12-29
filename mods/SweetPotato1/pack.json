@@ -1,0 +1,12 @@
+{
+  "name": "甜薯 1 自动通关",
+  "description": "锁 A。自动移动甜薯矿车，把鸡群引向计分区的两处地刺。",
+  "uuid": "local.sweetpotatopilot.level1",
+  "version": "1.0.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
