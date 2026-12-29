@@ -8,30 +8,31 @@
 
 | 关卡 | 版本 | 下载 |
 |---|---|---|
-| 幽灵辣椒任务 2 | 1.2.9 | [GhostPilot](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/GhostPilot-1.2.9.zip) |
-| 流星花任务 1 | 1.0.0 | [MeteorFlower1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/MeteorFlower1-1.0.0.zip) |
-| 毒液豌豆任务 2 | 1.2.0 | [PoisonPea2](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/PoisonPea2-1.2.0.zip) |
-| 毒液豌豆任务 3（禁叶） | 1.7.1 | [PoisonPea3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/PoisonPea3-1.7.1.zip) |
-| 毒液豌豆任务 4 | 1.3.0 | [PoisonPea4](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/PoisonPea4-1.3.0.zip) |
-| 寒冰菇任务 3 | 1.0.0 | [IceShroom3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/IceShroom3-1.0.0.zip) |
-| 寒冰菇任务 4 | 1.5.0 | [IceShroom4](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/IceShroom4-1.5.0.zip) |
-| 寒冰菇任务 5（禁叶轮冻辅助） | 1.1.0 | [IceShroom5](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/IceShroom5-1.1.0.zip) |
-| 吸血牛肝菌任务 1 | 1.1.0 | [Vamporcini1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Vamporcini1-1.1.0.zip) |
-| 吸血牛肝菌任务 3 | 1.2.0 | [Vamporcini3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Vamporcini3-1.2.0.zip) |
-| 甜薯任务 1 | 1.0.0 | [SweetPotato1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/SweetPotato1-1.0.0.zip) |
-| 巨浪沙滩 36 | 1.0.1 | [Beach36](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Beach36-1.0.1.zip) |
-| 巨浪沙滩 41 | 1.3.1 | [Beach41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Beach41-1.3.1.zip) |
-| 巨浪沙滩 42 | 1.0.0 | [Beach42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Beach42-1.0.0.zip) |
-| 云端堡垒 32 | 1.1.0 | [Sky32](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Sky32-1.1.0.zip) |
-| 古埃及 34 | 2.0.1 | [Egypt34](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Egypt34-2.0.1.zip) |
-| 古埃及 35 | 2.0.0 | [Egypt35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Egypt35-2.0.0.zip) |
-| 狂野西部 35 | 3.0.0 | [West35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/West35-3.0.0.zip) |
-| 冰河世界 39 | 2.0.1 | [Ice39](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Ice39-2.0.1.zip) |
-| 黑暗时代 29 | 1.0.0 | [Dark29](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Dark29-1.0.0.zip) |
-| 黑暗时代 30 | 1.2.0 | [Dark30](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Dark30-1.2.0.zip) |
-| 遥远未来 35 | 1.0.0 | [Future35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Future35-1.0.0.zip) |
-| 摇滚年代 41 | 3.7.0 | [Rock41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Rock41-3.7.0.zip) |
-| 摇滚年代 42 | 1.3.0 | [Rock42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.18.0/Rock42-1.3.0.zip) |
+| 幽灵辣椒任务 2 | 1.2.9 | [GhostPilot](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/GhostPilot-1.2.9.zip) |
+| 流星花任务 1 | 1.0.0 | [MeteorFlower1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/MeteorFlower1-1.0.0.zip) |
+| 毒液豌豆任务 2 | 1.2.0 | [PoisonPea2](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/PoisonPea2-1.2.0.zip) |
+| 毒液豌豆任务 3（禁叶） | 1.7.1 | [PoisonPea3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/PoisonPea3-1.7.1.zip) |
+| 毒液豌豆任务 4 | 1.3.0 | [PoisonPea4](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/PoisonPea4-1.3.0.zip) |
+| 寒冰菇任务 3 | 1.0.0 | [IceShroom3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/IceShroom3-1.0.0.zip) |
+| 寒冰菇任务 4 | 1.5.0 | [IceShroom4](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/IceShroom4-1.5.0.zip) |
+| 寒冰菇任务 5（禁叶轮冻辅助） | 1.1.0 | [IceShroom5](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/IceShroom5-1.1.0.zip) |
+| 吸血牛肝菌任务 1 | 1.1.0 | [Vamporcini1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Vamporcini1-1.1.0.zip) |
+| 吸血牛肝菌任务 3 | 1.2.0 | [Vamporcini3](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Vamporcini3-1.2.0.zip) |
+| 甜薯任务 1 | 1.0.0 | [SweetPotato1](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/SweetPotato1-1.0.0.zip) |
+| 甜薯任务 2 | 1.4.0 | [SweetPotato2](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/SweetPotato2-1.4.0.zip) |
+| 巨浪沙滩 36 | 1.0.1 | [Beach36](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Beach36-1.0.1.zip) |
+| 巨浪沙滩 41 | 1.3.1 | [Beach41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Beach41-1.3.1.zip) |
+| 巨浪沙滩 42 | 1.0.0 | [Beach42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Beach42-1.0.0.zip) |
+| 云端堡垒 32 | 1.1.0 | [Sky32](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Sky32-1.1.0.zip) |
+| 古埃及 34 | 2.0.1 | [Egypt34](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Egypt34-2.0.1.zip) |
+| 古埃及 35 | 2.0.0 | [Egypt35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Egypt35-2.0.0.zip) |
+| 狂野西部 35 | 3.0.0 | [West35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/West35-3.0.0.zip) |
+| 冰河世界 39 | 2.0.1 | [Ice39](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Ice39-2.0.1.zip) |
+| 黑暗时代 29 | 1.0.0 | [Dark29](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Dark29-1.0.0.zip) |
+| 黑暗时代 30 | 1.2.0 | [Dark30](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Dark30-1.2.0.zip) |
+| 遥远未来 35 | 1.0.0 | [Future35](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Future35-1.0.0.zip) |
+| 摇滚年代 41 | 3.7.0 | [Rock41](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Rock41-3.7.0.zip) |
+| 摇滚年代 42 | 1.3.0 | [Rock42](https://github.com/LeonIdris/PVZ2GE-LevelPilot/releases/download/v1.19.0/Rock42-1.3.0.zip) |
 
 ## 安装与使用
 
@@ -121,6 +122,12 @@
 锁 A 难度，目标为 4000 分。根据上下两条边路鸡群的位置移动甜薯矿车，将鸡引向第 2、4 路的地刺。
 
 本版已实战通关。请进入甜薯任务第 1 关，模组会自动操作矿车。
+
+### 甜薯任务 2
+
+锁 A 难度。黄金叶优先铺在预置甜薯和大喷菇脚下。第 2、4 路用高坚果守住花坛，受损后用坚果包扎术修复。提前打出僵尸鸡，给持板冲浪僵尸放垫材。
+
+从第 10 波起尽量保留叶绿素。末波高坚果前聚集至少 3 只僵尸（不计僵尸鸡）时，优先给同路大喷菇开大。两路同时积怪时先处理数量更多的一路。
 
 ### 巨浪沙滩 36
 
