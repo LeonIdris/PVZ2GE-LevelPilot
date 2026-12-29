@@ -1,0 +1,12 @@
+{
+  "name": "吸血牛肝菌 1 自动通关",
+  "description": "锁 A。阳光菇发育，玉米投手补路，三线射手交叉输出，牛肝菌拦截。",
+  "uuid": "local.vamporcinipilot.level1",
+  "version": "1.1.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
