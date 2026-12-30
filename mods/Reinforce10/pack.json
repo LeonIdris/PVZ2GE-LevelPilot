@@ -1,0 +1,12 @@
+{
+  "name": "防御植物 10 自动通关",
+  "description": "锁 A。西瓜投手优先落地，黏液桉果和岩浆番石榴拦截花坛前的僵尸。",
+  "uuid": "local.reinforcepilot.level10",
+  "version": "1.1.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
