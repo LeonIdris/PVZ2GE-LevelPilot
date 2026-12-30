@@ -1,0 +1,12 @@
+{
+  "name": "电流醋栗 5 自动通关",
+  "description": "锁 A。三组矿车电网分路拦截，坚果阻挡，优先处理鸡群和后场小鬼。",
+  "uuid": "local.electriccurrantpilot.level5",
+  "version": "1.3.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
