@@ -1,0 +1,12 @@
+{
+  "name": "黄油毛茛 4 自动通关",
+  "description": "锁 A。保护三株阳光菇和花坛，毛茛阻挡，大喷菇穿透输出。",
+  "uuid": "local.buttercuppilot.level4",
+  "version": "1.0.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
