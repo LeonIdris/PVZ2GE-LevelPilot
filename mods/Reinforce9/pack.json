@@ -1,0 +1,12 @@
+{
+  "name": "防御植物 9 自动通关",
+  "description": "锁 A。南瓜专保菜问和两株芹菜，矿车躲街机，末波菜问居中护三线，冬青留弹拦铁桶，扩展存储保留最近一局记录。",
+  "uuid": "local.reinforcepilot.level9",
+  "version": "1.5.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
