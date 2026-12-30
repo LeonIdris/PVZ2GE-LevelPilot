@@ -1,0 +1,12 @@
+{
+  "name": "电流醋栗 1 自动通关",
+  "description": "锁 A。矿车布置五路电网，全息坚果开盾，电流醋栗强化中路和后场。",
+  "uuid": "local.electriccurrantpilot.level1",
+  "version": "1.0.0",
+  "apiVersion": 2,
+  "packFormatVersion": 1,
+  "js": {
+    "entry": "scripts/main.js",
+    "requiresTrustedExecution": true
+  }
+}
